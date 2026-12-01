@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/FontCrate/FontCrate.csproj" />
+  <Project Path="src/PdfCrate/PdfCrate.csproj" />
+  <Project Path="src/PdfCrateIO/PdfCrateIO.csproj" />
+  <Project Path="tests/PdfCrateIO/Tests.PdfCrateIO.csproj" />
+</Solution>
